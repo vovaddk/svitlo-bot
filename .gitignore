@@ -1,0 +1,10 @@
+node_modules/
+data/
+out/
+coverage/
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.log

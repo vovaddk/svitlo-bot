@@ -1,0 +1,43 @@
+{
+  "name": "svitlo-bot",
+  "version": "0.1.0",
+  "description": "Unofficial Telegram bot that tracks scheduled power-outage schedules in Ukraine and notifies subscribers.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "start:fixtures": "node src/index.ts --fixtures",
+    "dev": "node --watch src/index.ts",
+    "check:live": "node scripts/check-live.ts",
+    "render:demo": "node scripts/render-demo.ts",
+    "fixtures:refresh": "node scripts/refresh-fixtures.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "npm run typecheck && npm run lint && npm run test"
+  },
+  "dependencies": {
+    "@grammyjs/auto-retry": "^2.0.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "cheerio": "^1.2.0",
+    "dejavu-fonts-ttf": "^2.37.3",
+    "grammy": "^1.48.0",
+    "luxon": "^3.7.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

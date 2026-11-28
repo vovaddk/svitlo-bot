@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "test/fixtures/khmelnytskyi/page-2026-11-28.html"
+        ],
+        "createdAt": "2026-11-27T23:06:05.182Z",
+        "reason": "Claude: verbatim recorded third-party page (hoe.com.ua) used as a parser test fixture; must not be edited"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "test/fixtures/khmelnytskyi/page-2026-11-28.html"
+        ],
+        "createdAt": "2026-11-27T23:06:05.297Z",
+        "reason": "Claude: verbatim recorded third-party page (hoe.com.ua) used as a parser test fixture; must not be edited"
+      }
+    ]
+  }
+}
